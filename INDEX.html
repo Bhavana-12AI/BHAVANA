@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenScape – Sustainable Living</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f9f4;
+        color: #2e4d2e;
+    }
+
+    header {
+        background: #3b7a3b;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px 0;
+    }
+
+    .search-box input {
+        width: 100%;
+        padding: 12px;
+        margin: 15px 0;
+        border: 2px solid #3b7a3b;
+        border-radius: 6px;
+    }
+
+    h2 {
+        border-left: 5px solid #3b7a3b;
+        padding-left: 10px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 8px;
+        padding: 15px;
+        margin: 10px 0;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background: #3b7a3b;
+        color: white;
+        margin-top: 30px;
+    }
+
+    @media(max-width:600px){
+        header { font-size: 22px; }
+    }
+</style>
+
+</head>
+<body>
+
+<header>🌿 GreenScape – Grow Sustainably</header>
+
+<div class="container">
+
+    <!-- Search Bar -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search gardening tips, plants or products..." onkeyup="searchContent()">
+    </div>
+
+    <!-- Gardening Tips -->
+    <h2>Gardening Tips</h2>
+    <div class="card content">Water plants early in the morning to reduce evaporation.</div>
+    <div class="card content">Use compost to enrich soil naturally and boost plant growth.</div>
+    <div class="card content">Group plants with similar watering needs to save water.</div>
+
+    <!-- Plant Care Guides -->
+    <h2>Plant Care Guides</h2>
+    <div class="card content">🌱 <b>Aloe Vera:</b> Needs bright sunlight and watering once every 2–3 weeks.</div>
+    <div class="card content">🌿 <b>Snake Plant:</b> Low-maintenance. Tolerates low light and minimal watering.</div>
+    <div class="card content">🌸 <b>Lavender:</b> Requires full sun and well-drained soil.</div>
+
+    <!-- Eco-Friendly Products -->
+    <h2>Eco-Friendly Products</h2>
+    <div class="card content"><b>Bamboo Toothbrush</b> – Biodegradable and sustainable alternative to plastic.</div>
+    <div class="card content"><b>Natural Compost Bag</b> – Made from plant-based materials.</div>
+    <div class="card content"><b>Organic Fertilizer</b> – Chemical-free, safe for soil and plants.</div>
+
+</div>
+
+<footer>© 2025 GreenScape • Sustainable Living for Everyone</footer>
+
+<script>
+function searchContent() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let items = document.getElementsByClassName("content");
+
+    for (let i = 0; i < items.length; i++) {
+        let text = items[i].innerText.toLowerCase();
+        items[i].style.display = text.includes(input) ? "block" : "none";
+    }
+}
+</script>
+
+</body>
+</html>
